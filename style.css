@@ -199,13 +199,14 @@ button:hover {
   background: #fff6f3;
   color: #9f2534;
   border: 1px solid #d98a98;
-  border-radius: 30px;
-  padding: 11px 20px;
+  border-radius: 20px;
+  padding: 6px 14px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: bold;
   cursor: pointer;
-  box-shadow: 0 3px 10px #9f253422;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px #9f253422;
   transition: 0.2s;
 }
 
