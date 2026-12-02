@@ -194,3 +194,23 @@ button:hover {
   color: #ffffff;
   text-decoration: underline;
 }
+
+.btn-musica {
+  background: #fff6f3;
+  color: #9f2534;
+  border: 1px solid #d98a98;
+  border-radius: 30px;
+  padding: 11px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 10px #9f253422;
+  transition: 0.2s;
+}
+
+.btn-musica:hover {
+  background: #ffe9e2;
+  transform: scale(1.03);
+}
+
